@@ -1,13 +1,13 @@
 {
-  "version": "20261128.3",
-  "notes": "- Fenix web app: the TuneIn menus (Favorites, Local Radio, By Location and the others) open again, and Back works in them.\n- Fenix web app: when you choose music that no zone is playing, the zone list opens right away, and the music starts in the zone you pick.\n- Fenix web app: a stopped player now shows the play button instead of the pause button.",
-  "installer": "MPS4-Fenix-Setup-20261128.3.exe",
-  "sha256": "F1099D2476F12A32DA73C016AEC9F5CBF9EBDC2D1FE4879813FB888CF79D1F89",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261128.3/MPS4-Fenix-Setup-20261128.3.exe",
+  "version": "20261129.1",
+  "notes": "- Media Library Manager: sorting ignores upper and lower case, so names such as \"coldplay\" and \"jimi hendrix\" appear in alphabetical order instead of after Z.\n- NuVo tuner set up as an auxiliary source: the song\u0027s album cover is looked up and shown in place of the placeholder, when the station sends the song title and artist.\n- NuVo tuner set up as an auxiliary source: station text in the form \"Title by Artist on Station\" now shows the title, artist and station separately.",
+  "installer": "MPS4-Fenix-Setup-20261129.1.exe",
+  "sha256": "B468D52F31A5CB4D3A33164E7E8BF97356E6DFE22151A5EE9A90E0759C0EA879",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261129.1/MPS4-Fenix-Setup-20261129.1.exe",
   "xp": {
-    "version": "20261128.3",
-    "installer": "MPS4-Fenix-Setup-XP-20261128.3.exe",
-    "sha256": "73F885FD36FDE0BED832F2F6BC6ED9771E6ABBF1A997533B562D13D457A5ECAE",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261128.3/MPS4-Fenix-Setup-XP-20261128.3.exe"
+    "version": "20261129.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261129.1.exe",
+    "sha256": "9B30994B323146548818D6125B23104A251E7E13B43170471DDB10E6629BD3ED",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261129.1/MPS4-Fenix-Setup-XP-20261129.1.exe"
   }
 }
