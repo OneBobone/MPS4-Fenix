@@ -1,13 +1,13 @@
 {
-  "version": "20261129.2",
-  "notes": "- Playing an artist now queues the songs album by album, oldest album first, each album in track order. The album years are read from the music files in the background after start-up, so the year order applies once that has finished.\n- NuVo tuner set up as an auxiliary source: the tuner is shown by its name on the NuVo amplifier (\"NuVo Tuner A\"), and the Radio list shows that name instead of \"NuVo Radio\".\n- NuVo tuner set up as an auxiliary source: the server no longer changes the NuVo setting of the input a tuner is connected to.\n- Auxiliary page: an input where the NuVo amplifier has a source of its own is shown as \"Unprovided source\" with the amplifier\u0027s name for it, such as \"DVD\". Choosing a type and saving replaces it.",
-  "installer": "MPS4-Fenix-Setup-20261129.2.exe",
-  "sha256": "9386022842082AF9A898AC9D1FC890D96E9EA96665E7528CBDDD5D6C8860EB00",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261129.2/MPS4-Fenix-Setup-20261129.2.exe",
+  "version": "20261129.3",
+  "notes": "- Windows XP: Pandora tracks start again instead of being skipped one after another. Connections to Pandora\u0027s servers no longer wait about 20 seconds on an IPv6 address that XP cannot reach.\n- Windows XP: while a Pandora track plays, the next track is downloaded in advance, so it starts at once.\n- Windows XP: the internet connection check and other plain web requests no longer wait about 20 seconds on unreachable IPv6 addresses.",
+  "installer": "MPS4-Fenix-Setup-20261129.3.exe",
+  "sha256": "4DCC33A5C03162DACC9DF21044FC44D891EC9217E574312BBB7D930AD49DBB7D",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261129.3/MPS4-Fenix-Setup-20261129.3.exe",
   "xp": {
-    "version": "20261129.2",
-    "installer": "MPS4-Fenix-Setup-XP-20261129.2.exe",
-    "sha256": "56D4FA2F7A34E1CEBB29183206F285C903210F41DE03620F1AA85D88F25F0B5E",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261129.2/MPS4-Fenix-Setup-XP-20261129.2.exe"
+    "version": "20261129.3",
+    "installer": "MPS4-Fenix-Setup-XP-20261129.3.exe",
+    "sha256": "32F0CBC92F842F17A53B4D107966EF4E9B2C8863F26CF5877C035CA768C71B0A",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261129.3/MPS4-Fenix-Setup-XP-20261129.3.exe"
   }
 }
