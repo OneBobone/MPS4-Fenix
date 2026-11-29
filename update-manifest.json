@@ -1,13 +1,13 @@
 {
-  "version": "20261129.3",
-  "notes": "- Windows XP: Pandora tracks start again instead of being skipped one after another. Connections to Pandora\u0027s servers no longer wait about 20 seconds on an IPv6 address that XP cannot reach.\n- Windows XP: while a Pandora track plays, the next track is downloaded in advance, so it starts at once.\n- Windows XP: the internet connection check and other plain web requests no longer wait about 20 seconds on unreachable IPv6 addresses.",
-  "installer": "MPS4-Fenix-Setup-20261129.3.exe",
-  "sha256": "4DCC33A5C03162DACC9DF21044FC44D891EC9217E574312BBB7D930AD49DBB7D",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261129.3/MPS4-Fenix-Setup-20261129.3.exe",
+  "version": "20261129.4",
+  "notes": "- Windows XP: IPv6 is switched off from the next restart of the box. XP cannot reach IPv6 addresses on these systems, and every program (radio streams included) had to wait about 20 seconds before falling back to IPv4. After the restart, connections use IPv4 at once.",
+  "installer": "MPS4-Fenix-Setup-20261129.4.exe",
+  "sha256": "087FAC3AAF2F9330B6A3477E927E23B7AB0FFAA5E337D4D7FD76CAEDE17A5212",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261129.4/MPS4-Fenix-Setup-20261129.4.exe",
   "xp": {
-    "version": "20261129.3",
-    "installer": "MPS4-Fenix-Setup-XP-20261129.3.exe",
-    "sha256": "32F0CBC92F842F17A53B4D107966EF4E9B2C8863F26CF5877C035CA768C71B0A",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261129.3/MPS4-Fenix-Setup-XP-20261129.3.exe"
+    "version": "20261129.4",
+    "installer": "MPS4-Fenix-Setup-XP-20261129.4.exe",
+    "sha256": "EEE5F140E6B4504D6599647B24AED6EBFCB0CC56D2E001BB43E7D7D650CE213E",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261129.4/MPS4-Fenix-Setup-XP-20261129.4.exe"
   }
 }
