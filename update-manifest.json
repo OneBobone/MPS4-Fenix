@@ -1,13 +1,13 @@
 {
-  "version": "20261129.4",
-  "notes": "- Windows XP: IPv6 is switched off from the next restart of the box. XP cannot reach IPv6 addresses on these systems, and every program (radio streams included) had to wait about 20 seconds before falling back to IPv4. After the restart, connections use IPv4 at once.",
-  "installer": "MPS4-Fenix-Setup-20261129.4.exe",
-  "sha256": "087FAC3AAF2F9330B6A3477E927E23B7AB0FFAA5E337D4D7FD76CAEDE17A5212",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261129.4/MPS4-Fenix-Setup-20261129.4.exe",
+  "version": "20261129.6",
+  "notes": "- Windows XP: IPv6 stays switched on. Version 20261129.4 switched it off from the next restart, which stopped the built-in browser (Supermium) from showing pages, including the Spotify and TIDAL sign-in. Boxes that installed 20261129.4 get IPv6 back from their next restart.",
+  "installer": "MPS4-Fenix-Setup-20261129.6.exe",
+  "sha256": "6DE6C3D9C7C1580AA6235F6817AFD47A9211285FA8277759D014C500DB49615B",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261129.6/MPS4-Fenix-Setup-20261129.6.exe",
   "xp": {
-    "version": "20261129.4",
-    "installer": "MPS4-Fenix-Setup-XP-20261129.4.exe",
-    "sha256": "EEE5F140E6B4504D6599647B24AED6EBFCB0CC56D2E001BB43E7D7D650CE213E",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261129.4/MPS4-Fenix-Setup-XP-20261129.4.exe"
+    "version": "20261129.6",
+    "installer": "MPS4-Fenix-Setup-XP-20261129.6.exe",
+    "sha256": "506027BF1AD7ED295C0ABB2C4492A964408902F238912E500CBF3E0BE16D38C1",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261129.6/MPS4-Fenix-Setup-XP-20261129.6.exe"
   }
 }
