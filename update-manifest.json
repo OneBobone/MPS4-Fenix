@@ -1,13 +1,13 @@
 {
-  "version": "20261129.6",
-  "notes": "- Windows XP: IPv6 stays switched on. Version 20261129.4 switched it off from the next restart, which stopped the built-in browser (Supermium) from showing pages, including the Spotify and TIDAL sign-in. Boxes that installed 20261129.4 get IPv6 back from their next restart.",
-  "installer": "MPS4-Fenix-Setup-20261129.6.exe",
-  "sha256": "6DE6C3D9C7C1580AA6235F6817AFD47A9211285FA8277759D014C500DB49615B",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261129.6/MPS4-Fenix-Setup-20261129.6.exe",
+  "version": "20261130.1",
+  "notes": "- NuVo tuner: the apps show how far into the song the station is. A new song starts a few seconds in and counts up; its length comes from MusicBrainz, and until then the song runs on 3:20 so the progress bar moves. Slogans between songs show no time. The NuVo wall controls keep the tuner\u0027s own display.\n- NuVo tuner: a slogan or a song without a cover shows the placeholder instead of the previous cover.\n- NuVo tuner: NuVo Favorites can be chosen in the apps again and play in the room listening to the tuner. Sources, Adv. Zone Control and Setup are no longer in the tuner\u0027s menu.\n- NuVo tuner: the tuner input takes its Auxiliary page display name; the amplifier\u0027s other inputs keep their own names as \"Unprovided source\".\n- Named amplifier inputs, such as \"DVD\", are back in the apps\u0027 source list.\n- MusicPort: an empty queue says nothing is playing, and only the house\u0027s zones are listed after a restart.\n- Auxiliary page: the amplifier\u0027s sources are read again if it answers late.\n- SiriusXM: the channel list loads after signing in.\n- Content page: the Spotify sign-in link opens Spotify\u0027s login page.",
+  "installer": "MPS4-Fenix-Setup-20261130.1.exe",
+  "sha256": "6C824D238E8091D337369B3339B456A1DA7A28B8B522B15E004F9159A46C0885",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261130.1/MPS4-Fenix-Setup-20261130.1.exe",
   "xp": {
-    "version": "20261129.6",
-    "installer": "MPS4-Fenix-Setup-XP-20261129.6.exe",
-    "sha256": "506027BF1AD7ED295C0ABB2C4492A964408902F238912E500CBF3E0BE16D38C1",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261129.6/MPS4-Fenix-Setup-XP-20261129.6.exe"
+    "version": "20261130.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261130.1.exe",
+    "sha256": "173284270E06699034EAA140B7B3163925B87BB8C183F9159C66BA4C2BECECD4",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261130.1/MPS4-Fenix-Setup-XP-20261130.1.exe"
   }
 }
