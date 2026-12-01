@@ -1,13 +1,13 @@
 {
-  "version": "20261130.2",
-  "notes": "- Players start in seconds again on systems where an earlier VLC update was left half done (old VLC program files under a newer VLC). The installer now checks all of VLC\u0027s main files and, when needed, reinstalls VLC 2.2.8 with Media Control Server stopped. On such systems the players could take several minutes to come up after every restart.",
-  "installer": "MPS4-Fenix-Setup-20261130.2.exe",
-  "sha256": "E04CA5663D934ED1884E9E9DF3457E32DDE08D72669140ADBA277DA9780A0F04",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261130.2/MPS4-Fenix-Setup-20261130.2.exe",
+  "version": "20261201.1",
+  "notes": "- SiriusXM works again on Windows XP systems. The account signed in, but the channel list and playback then failed because part of the sign-in was lost on its way through the XP secure connection.\n- iHeartRadio: when a live station cannot be played, the player now waits longer between attempts and stops after 5 minutes, instead of retrying every two seconds without end. Choosing the station again starts a fresh attempt.",
+  "installer": "MPS4-Fenix-Setup-20261201.1.exe",
+  "sha256": "30C4ADFD0156AADD217541C707A63BD9D76E11143A23545A634DEF643ACB7613",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261201.1/MPS4-Fenix-Setup-20261201.1.exe",
   "xp": {
-    "version": "20261130.2",
-    "installer": "MPS4-Fenix-Setup-XP-20261130.2.exe",
-    "sha256": "79C0C3929C712A14047FC21A17AE9AF1ED7402FC10FDFE91362FC6382909464B",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261130.2/MPS4-Fenix-Setup-XP-20261130.2.exe"
+    "version": "20261201.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261201.1.exe",
+    "sha256": "84B8D3194A3BCD894EA3FD03585BF20CDD4F69A51F47C6CD245205FE70B2781A",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261201.1/MPS4-Fenix-Setup-XP-20261201.1.exe"
   }
 }
