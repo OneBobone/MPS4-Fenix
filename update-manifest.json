@@ -1,13 +1,13 @@
 {
-  "version": "20261203.1",
-  "notes": "- Windows XP: Spotify and TIDAL sign-in now always opens Supermium. An old Google Chrome on the MPS4 was used instead and could not connect to Spotify.\n- Windows XP installer: fixes a first installation that could stop while copying files because the old software started again during Setup.\n- Windows XP rollback: the original NuVo bridge service is switched back on.\n- Content page: shorter sign-in instructions for Spotify and TIDAL (press Add Account), and separate instructions for Amazon Music.",
-  "installer": "MPS4-Fenix-Setup-20261203.1.exe",
-  "sha256": "5485A0103DEE412DF18FFE2E51469FAB16A1B9D64DD0060796EAA7D30A8D5846",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261203.1/MPS4-Fenix-Setup-20261203.1.exe",
+  "version": "20261203.2",
+  "notes": "- Windows XP: fixes sound outputs being deleted after a Remote Desktop connection or a temporary change of sound device.\n- Windows XP: the four outputs of the Attero Tech MatchBox are now created automatically (Music Server A-D); the old Configurator is no longer needed for this.\n- If your NuVo source assignments were lost, assign the outputs again once on Config \u003e Sources.",
+  "installer": "MPS4-Fenix-Setup-20261203.2.exe",
+  "sha256": "E1B980AF67A6292703462B05D2D3A92D0103946015E8AB1BE9189B1983A4FD12",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261203.2/MPS4-Fenix-Setup-20261203.2.exe",
   "xp": {
-    "version": "20261203.1",
-    "installer": "MPS4-Fenix-Setup-XP-20261203.1.exe",
-    "sha256": "2A30B5B5A9861B596A9AE0B1DEDECD9FB389E793A86BBE92F60433FB0BE9345A",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261203.1/MPS4-Fenix-Setup-XP-20261203.1.exe"
+    "version": "20261203.2",
+    "installer": "MPS4-Fenix-Setup-XP-20261203.2.exe",
+    "sha256": "93E772A5584D27E11D1F2AB25148955329EF5EBB3EFFFC8023035E955A05C742",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261203.2/MPS4-Fenix-Setup-XP-20261203.2.exe"
   }
 }
