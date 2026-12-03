@@ -1,13 +1,13 @@
 {
-  "version": "20261201.1",
-  "notes": "- SiriusXM works again on Windows XP systems. The account signed in, but the channel list and playback then failed because part of the sign-in was lost on its way through the XP secure connection.\n- iHeartRadio: when a live station cannot be played, the player now waits longer between attempts and stops after 5 minutes, instead of retrying every two seconds without end. Choosing the station again starts a fresh attempt.",
-  "installer": "MPS4-Fenix-Setup-20261201.1.exe",
-  "sha256": "30C4ADFD0156AADD217541C707A63BD9D76E11143A23545A634DEF643ACB7613",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261201.1/MPS4-Fenix-Setup-20261201.1.exe",
+  "version": "20261203.1",
+  "notes": "- Windows XP: Spotify and TIDAL sign-in now always opens Supermium. An old Google Chrome on the MPS4 was used instead and could not connect to Spotify.\n- Windows XP installer: fixes a first installation that could stop while copying files because the old software started again during Setup.\n- Windows XP rollback: the original NuVo bridge service is switched back on.\n- Content page: shorter sign-in instructions for Spotify and TIDAL (press Add Account), and separate instructions for Amazon Music.",
+  "installer": "MPS4-Fenix-Setup-20261203.1.exe",
+  "sha256": "5485A0103DEE412DF18FFE2E51469FAB16A1B9D64DD0060796EAA7D30A8D5846",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261203.1/MPS4-Fenix-Setup-20261203.1.exe",
   "xp": {
-    "version": "20261201.1",
-    "installer": "MPS4-Fenix-Setup-XP-20261201.1.exe",
-    "sha256": "84B8D3194A3BCD894EA3FD03585BF20CDD4F69A51F47C6CD245205FE70B2781A",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261201.1/MPS4-Fenix-Setup-XP-20261201.1.exe"
+    "version": "20261203.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261203.1.exe",
+    "sha256": "2A30B5B5A9861B596A9AE0B1DEDECD9FB389E793A86BBE92F60433FB0BE9345A",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261203.1/MPS4-Fenix-Setup-XP-20261203.1.exe"
   }
 }
