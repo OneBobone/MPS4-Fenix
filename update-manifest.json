@@ -1,13 +1,13 @@
 {
-  "version": "20261203.3",
-  "notes": "- Windows XP: Spotify and TIDAL accounts can now be linked from another PC. Press Add Account on the Content page, download the small helper it offers, and run it. The MPS4 desktop opens on your PC with the Content page ready; press Add Account there. Sound stays on the MPS4. Windows may warn that the helper is not signed.\n- Windows XP: the helper signs in to the MPS4 for you. The next time, the same button just connects.\n- The Amazon Music text on the Content page now matches the other services.",
-  "installer": "MPS4-Fenix-Setup-20261203.3.exe",
-  "sha256": "0E6004C4502C9CCC2CF9CE40DF7C08F1A808EC715F4EAD4219E3BCFF404F2A27",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261203.3/MPS4-Fenix-Setup-20261203.3.exe",
+  "version": "20261203.4",
+  "notes": "- Windows XP: remote sign-in now works on units where Remote Desktop was off, such as the MPS4 v1. Pressing Download or Connect on the Content page switches it on and allows it through the Windows firewall for private network addresses only. Units where it is already on are not changed.",
+  "installer": "MPS4-Fenix-Setup-20261203.4.exe",
+  "sha256": "610879C9566932FD11AC3B8060418399B33A94C9272F53ADDA18F41B8F98223B",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261203.4/MPS4-Fenix-Setup-20261203.4.exe",
   "xp": {
-    "version": "20261203.3",
-    "installer": "MPS4-Fenix-Setup-XP-20261203.3.exe",
-    "sha256": "73F7A7FA2C143495A683BF4BCF01745D857BEE3E0C26B5757BBEF7B6DB616E17",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261203.3/MPS4-Fenix-Setup-XP-20261203.3.exe"
+    "version": "20261203.4",
+    "installer": "MPS4-Fenix-Setup-XP-20261203.4.exe",
+    "sha256": "139343EA45F59D5AD94C3645DD73203DF9564468082340BF573CCDD52C95B2B3",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261203.4/MPS4-Fenix-Setup-XP-20261203.4.exe"
   }
 }
