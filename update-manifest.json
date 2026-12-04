@@ -1,13 +1,13 @@
 {
-  "version": "20261203.4",
-  "notes": "- Windows XP: remote sign-in now works on units where Remote Desktop was off, such as the MPS4 v1. Pressing Download or Connect on the Content page switches it on and allows it through the Windows firewall for private network addresses only. Units where it is already on are not changed.",
-  "installer": "MPS4-Fenix-Setup-20261203.4.exe",
-  "sha256": "610879C9566932FD11AC3B8060418399B33A94C9272F53ADDA18F41B8F98223B",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261203.4/MPS4-Fenix-Setup-20261203.4.exe",
+  "version": "20261204.1",
+  "notes": "- TuneBridge: searching inside a service (SiriusXM, TuneIn, Spotify, TIDAL, KKBox and others) now works. Before, a search could leave TuneBridge unable to list stations until it was restarted.\n- TuneBridge: the server now supports signing in and out of Pandora, iHeartRadio, SiriusXM and Calm Radio from the app.\n- Sign-in from the apps is turned off by default for now. Add accounts on the Config page.\n- SiriusXM sign-in from the apps uses the current SiriusXM login.\n- On a new or reset server, the \"Synced libraries\" services start unticked on the Content page.\n- Windows XP servers: the Software page can start AnyDesk for a remote support session.\n- Log files no longer contain passwords, account details or mail sender details.",
+  "installer": "MPS4-Fenix-Setup-20261204.1.exe",
+  "sha256": "7913446D26ED2F2BAB4CE04CC8F3D0C617B8105914F593B4E307BFAFCCE7A773",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261204.1/MPS4-Fenix-Setup-20261204.1.exe",
   "xp": {
-    "version": "20261203.4",
-    "installer": "MPS4-Fenix-Setup-XP-20261203.4.exe",
-    "sha256": "139343EA45F59D5AD94C3645DD73203DF9564468082340BF573CCDD52C95B2B3",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261203.4/MPS4-Fenix-Setup-XP-20261203.4.exe"
+    "version": "20261204.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261204.1.exe",
+    "sha256": "1C10A3D9FD6AD99106176888104FFE8A12A1C31C288E1765BA7E5FBB5C0CA765",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261204.1/MPS4-Fenix-Setup-XP-20261204.1.exe"
   }
 }
