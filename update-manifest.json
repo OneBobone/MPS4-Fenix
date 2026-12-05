@@ -1,13 +1,13 @@
 {
-  "version": "20261205.2",
-  "notes": "- Fenix: tap the service name on Now Playing to change provider. A list opens with My music, Playlists and every service; tap through to choose music, use the arrow to go back, and the list closes when music starts.\n- Fenix: Albums, Artists, Songs and Genres are now under one \"My music\" tab, each with its own icon. The Back arrow returns to My music.\n- Fenix: tap FENIX in the top-left corner to go Home. The Home tab is gone from the menu bar.\n- Fenix: the A–Z letter list is also available on Albums and Artists opened from Now Playing.\n- Fenix: the zone and source selectors on Now Playing no longer show drop-down arrows.\n- MusicPort: the Now Playing menu opens just above the bottom bar, next to the triangle you tapped, without changing the background. Tap outside it to close it.\n- CasaNova: My music and Playlists have their own icons.\n- All apps: the Now Playing cover is loaded at full size, so it stays sharp on large screens.",
-  "installer": "MPS4-Fenix-Setup-20261205.2.exe",
-  "sha256": "A9030807021091E3785E1B4530A158A82BC7E7EA8AC6A198601959AE1EC93CBE",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.2/MPS4-Fenix-Setup-20261205.2.exe",
+  "version": "20261205.3",
+  "notes": "- Playlists: songs removed from a playlist in Media Library Manager are no longer queued or played when the playlist is started.\n- MusicPort on phones: a new layout like the iPhone app, with Favorites, Radio, Artists, Albums and More tabs, a full-screen Now Playing (power, volume, tone \u0026 balance), a Queue sheet with Edit, Clear and Save, and a Zones sheet with Party and All off. iPads keep the current layout.\n- MusicPort on phones: the app is used upright; turning the phone sideways shows a reminder to turn it back.\n- MusicPort: song lists and the queue show album, artist and track number on large screens, and title and artist on smaller screens.",
+  "installer": "MPS4-Fenix-Setup-20261205.3.exe",
+  "sha256": "4ED41CEF295D7B98BD5F8BEB6244CED32067D484AB1C4B718ADE5A45B84DB6EC",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.3/MPS4-Fenix-Setup-20261205.3.exe",
   "xp": {
-    "version": "20261205.2",
-    "installer": "MPS4-Fenix-Setup-XP-20261205.2.exe",
-    "sha256": "B6473639E49880C595288C6D9F5A7F462FB068D0E55DEC6FFFF6A8873978C916",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.2/MPS4-Fenix-Setup-XP-20261205.2.exe"
+    "version": "20261205.3",
+    "installer": "MPS4-Fenix-Setup-XP-20261205.3.exe",
+    "sha256": "E7C476E7E85234DACD6FC26F4A94F9743791DFC777D7B49FBDFD4BAD5516DF36",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.3/MPS4-Fenix-Setup-XP-20261205.3.exe"
   }
 }
