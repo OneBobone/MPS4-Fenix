@@ -1,13 +1,13 @@
 {
-  "version": "20261205.6",
-  "notes": "- MusicPort: \"All songs\" in a genre or composer list now shows that genre\u0027s or composer\u0027s songs, and Play all plays them.",
-  "installer": "MPS4-Fenix-Setup-20261205.6.exe",
-  "sha256": "0AFD8C63EB8991C2C84FF3F4A3139B6C4CC4D88A28AA230DB6F99A35C39903DF",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.6/MPS4-Fenix-Setup-20261205.6.exe",
+  "version": "20261205.7",
+  "notes": "- NuVo tuner and other connected audio systems: the log no longer fills up with position updates while music plays (about 25 MB a day before), so log history is kept for troubleshooting.",
+  "installer": "MPS4-Fenix-Setup-20261205.7.exe",
+  "sha256": "2329CF50C2600E88D6FEB24DA8464D91A61E084CB717F2A52FD7B40C8442E332",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.7/MPS4-Fenix-Setup-20261205.7.exe",
   "xp": {
-    "version": "20261205.6",
-    "installer": "MPS4-Fenix-Setup-XP-20261205.6.exe",
-    "sha256": "6FF00DBC1E7900EC3969586ED80D2E95ADB412F939093F0B9CF3CF7C7BA9761B",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.6/MPS4-Fenix-Setup-XP-20261205.6.exe"
+    "version": "20261205.7",
+    "installer": "MPS4-Fenix-Setup-XP-20261205.7.exe",
+    "sha256": "908EB738EF603EF972B8B74304431396CDDF79A9E3E97B18AE9D2CC350D6E6D9",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.7/MPS4-Fenix-Setup-XP-20261205.7.exe"
   }
 }
