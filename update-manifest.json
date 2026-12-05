@@ -1,13 +1,13 @@
 {
-  "version": "20261205.4",
-  "notes": "- MusicPort on phones: the Now Playing menu (TuneBridge) opens as a full-screen list with Cancel, like the iPhone app. Before, it could open out of view or close again at once.\n- MusicPort on phones: the album window and its Play options now fit inside the screen.",
-  "installer": "MPS4-Fenix-Setup-20261205.4.exe",
-  "sha256": "668C0D3E20F6DABB1C65DFD61CB0AF43AFECA5C661929C433DF95DA3A43AA8F7",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.4/MPS4-Fenix-Setup-20261205.4.exe",
+  "version": "20261205.5",
+  "notes": "- MusicPort: an artist\u0027s \"All songs\" now lists the artist\u0027s songs (it showed 0). Play all plays them all; tapping a song plays just that song.\n- Firmware update page: after an update, the start-up steps (configuration service, media server, player shells) are ticked off one by one instead of all at once.",
+  "installer": "MPS4-Fenix-Setup-20261205.5.exe",
+  "sha256": "EF69985136051B47864F747CDFC0A6DB3DF430752B527ED0E2B3AAD916124993",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.5/MPS4-Fenix-Setup-20261205.5.exe",
   "xp": {
-    "version": "20261205.4",
-    "installer": "MPS4-Fenix-Setup-XP-20261205.4.exe",
-    "sha256": "218A406DDBEC0F3F78EB2C2D0D6BDA26E5C3855E09076B644ABAA6DCB5F95B78",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.4/MPS4-Fenix-Setup-XP-20261205.4.exe"
+    "version": "20261205.5",
+    "installer": "MPS4-Fenix-Setup-XP-20261205.5.exe",
+    "sha256": "D76FBFA91C1F66FFA346B36DFAE22D79D7702CDEC30858915EC2897DCE7AFB2B",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.5/MPS4-Fenix-Setup-XP-20261205.5.exe"
   }
 }
