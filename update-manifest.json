@@ -1,13 +1,13 @@
 {
-  "version": "20261205.7",
-  "notes": "- NuVo tuner and other connected audio systems: the log no longer fills up with position updates while music plays (about 25 MB a day before), so log history is kept for troubleshooting.",
-  "installer": "MPS4-Fenix-Setup-20261205.7.exe",
-  "sha256": "2329CF50C2600E88D6FEB24DA8464D91A61E084CB717F2A52FD7B40C8442E332",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.7/MPS4-Fenix-Setup-20261205.7.exe",
+  "version": "20261206.1",
+  "notes": "- New: mono per zone. Config \u003e Aux now has \"Zone settings\", with the display name and a Mono option for each zone, for rooms where nobody sits between the speakers. A mono zone plays MPS4 music in mono when every room on that source is mono; tick \"Force other zones\" to make the source mono for all rooms on it. NuVo tuners and other sources stay stereo.\n- MusicPort: opening an artist, genre or composer shows its albums at once, instead of first loading the whole album page.",
+  "installer": "MPS4-Fenix-Setup-20261206.1.exe",
+  "sha256": "B161326DE05419825254AD66C7146720CA5E2C7406CD242E43E4C50A6EA4BF60",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261206.1/MPS4-Fenix-Setup-20261206.1.exe",
   "xp": {
-    "version": "20261205.7",
-    "installer": "MPS4-Fenix-Setup-XP-20261205.7.exe",
-    "sha256": "908EB738EF603EF972B8B74304431396CDDF79A9E3E97B18AE9D2CC350D6E6D9",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.7/MPS4-Fenix-Setup-XP-20261205.7.exe"
+    "version": "20261206.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261206.1.exe",
+    "sha256": "BD86C13DF8B5BFF7AF5D82EC10E2F9CF783BDD4C91DB065F1835CD309963DEA3",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261206.1/MPS4-Fenix-Setup-XP-20261206.1.exe"
   }
 }
