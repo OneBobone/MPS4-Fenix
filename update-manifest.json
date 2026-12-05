@@ -1,13 +1,13 @@
 {
-  "version": "20261204.1",
-  "notes": "- TuneBridge: searching inside a service (SiriusXM, TuneIn, Spotify, TIDAL, KKBox and others) now works. Before, a search could leave TuneBridge unable to list stations until it was restarted.\n- TuneBridge: the server now supports signing in and out of Pandora, iHeartRadio, SiriusXM and Calm Radio from the app.\n- Sign-in from the apps is turned off by default for now. Add accounts on the Config page.\n- SiriusXM sign-in from the apps uses the current SiriusXM login.\n- On a new or reset server, the \"Synced libraries\" services start unticked on the Content page.\n- Windows XP servers: the Software page can start AnyDesk for a remote support session.\n- Log files no longer contain passwords, account details or mail sender details.",
-  "installer": "MPS4-Fenix-Setup-20261204.1.exe",
-  "sha256": "7913446D26ED2F2BAB4CE04CC8F3D0C617B8105914F593B4E307BFAFCCE7A773",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261204.1/MPS4-Fenix-Setup-20261204.1.exe",
+  "version": "20261205.1",
+  "notes": "- MusicPort: search in Spotify, TIDAL, SiriusXM and other services now opens the results list.\n- MusicPort: the \"Searching...\" box closes when the search is done.\n- MusicPort: dialogs are smaller, and the confirm button says Search, OK or Save to match the box. Fenix uses the same button labels.\n- All apps show services by their own names: SiriusXM, TIDAL, KKBOX, TuneIn and Calm Radio.\n- While sign-in from the apps is off, services that need a sign-in and have no account are no longer listed.\n- Windows XP servers: a Remote Desktop session no longer moves the player onto the Remote Desktop sound device. When the box\u0027s own sound card returns, the NuVo source links move to the new player automatically.",
+  "installer": "MPS4-Fenix-Setup-20261205.1.exe",
+  "sha256": "B06C23FA76B4630D96C22BA3A85A3DFC1E89B898588837C29AFFC4D3FC041419",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.1/MPS4-Fenix-Setup-20261205.1.exe",
   "xp": {
-    "version": "20261204.1",
-    "installer": "MPS4-Fenix-Setup-XP-20261204.1.exe",
-    "sha256": "1C10A3D9FD6AD99106176888104FFE8A12A1C31C288E1765BA7E5FBB5C0CA765",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261204.1/MPS4-Fenix-Setup-XP-20261204.1.exe"
+    "version": "20261205.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261205.1.exe",
+    "sha256": "2EC354DEB230EDBEE8ADA89440134FB07B72DACCEDBC3B59498E2D369EDE68F4",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.1/MPS4-Fenix-Setup-XP-20261205.1.exe"
   }
 }
