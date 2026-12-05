@@ -1,13 +1,13 @@
 {
-  "version": "20261205.5",
-  "notes": "- MusicPort: an artist\u0027s \"All songs\" now lists the artist\u0027s songs (it showed 0). Play all plays them all; tapping a song plays just that song.\n- Firmware update page: after an update, the start-up steps (configuration service, media server, player shells) are ticked off one by one instead of all at once.",
-  "installer": "MPS4-Fenix-Setup-20261205.5.exe",
-  "sha256": "EF69985136051B47864F747CDFC0A6DB3DF430752B527ED0E2B3AAD916124993",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.5/MPS4-Fenix-Setup-20261205.5.exe",
+  "version": "20261205.6",
+  "notes": "- MusicPort: \"All songs\" in a genre or composer list now shows that genre\u0027s or composer\u0027s songs, and Play all plays them.",
+  "installer": "MPS4-Fenix-Setup-20261205.6.exe",
+  "sha256": "0AFD8C63EB8991C2C84FF3F4A3139B6C4CC4D88A28AA230DB6F99A35C39903DF",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.6/MPS4-Fenix-Setup-20261205.6.exe",
   "xp": {
-    "version": "20261205.5",
-    "installer": "MPS4-Fenix-Setup-XP-20261205.5.exe",
-    "sha256": "D76FBFA91C1F66FFA346B36DFAE22D79D7702CDEC30858915EC2897DCE7AFB2B",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.5/MPS4-Fenix-Setup-XP-20261205.5.exe"
+    "version": "20261205.6",
+    "installer": "MPS4-Fenix-Setup-XP-20261205.6.exe",
+    "sha256": "6FF00DBC1E7900EC3969586ED80D2E95ADB412F939093F0B9CF3CF7C7BA9761B",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261205.6/MPS4-Fenix-Setup-XP-20261205.6.exe"
   }
 }
