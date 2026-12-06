@@ -1,13 +1,13 @@
 {
-  "version": "20261206.1",
-  "notes": "- New: mono per zone. Config \u003e Aux now has \"Zone settings\", with the display name and a Mono option for each zone, for rooms where nobody sits between the speakers. A mono zone plays MPS4 music in mono when every room on that source is mono; tick \"Force other zones\" to make the source mono for all rooms on it. NuVo tuners and other sources stay stereo.\n- MusicPort: opening an artist, genre or composer shows its albums at once, instead of first loading the whole album page.",
-  "installer": "MPS4-Fenix-Setup-20261206.1.exe",
-  "sha256": "B161326DE05419825254AD66C7146720CA5E2C7406CD242E43E4C50A6EA4BF60",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261206.1/MPS4-Fenix-Setup-20261206.1.exe",
+  "version": "20261206.2",
+  "notes": "- Fixed: after the Spotify Remote sign-in window was closed, the box\u0027s screen and AnyDesk could stay black (logon screen). The desktop now comes back on the screen by itself within a few seconds.\n- AnyDesk support: the support password is now always set when support is switched on, so a support connection no longer needs to be accepted on the box.\n- Spotify sign-in: the log now records why the sign-in page closed, to help with support.",
+  "installer": "MPS4-Fenix-Setup-20261206.2.exe",
+  "sha256": "798D1D429FC57D9EB0993766C7935C392F1C9FBF817C803F9FBD92F068E7E1F4",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261206.2/MPS4-Fenix-Setup-20261206.2.exe",
   "xp": {
-    "version": "20261206.1",
-    "installer": "MPS4-Fenix-Setup-XP-20261206.1.exe",
-    "sha256": "BD86C13DF8B5BFF7AF5D82EC10E2F9CF783BDD4C91DB065F1835CD309963DEA3",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261206.1/MPS4-Fenix-Setup-XP-20261206.1.exe"
+    "version": "20261206.2",
+    "installer": "MPS4-Fenix-Setup-XP-20261206.2.exe",
+    "sha256": "C612AF4851DDA0CD7BE99F34423ED1AEF746DEF56C302A36E2C100A4AEF91D51",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261206.2/MPS4-Fenix-Setup-XP-20261206.2.exe"
   }
 }
