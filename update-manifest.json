@@ -1,13 +1,13 @@
 {
-  "version": "20261206.2",
-  "notes": "- Fixed: after the Spotify Remote sign-in window was closed, the box\u0027s screen and AnyDesk could stay black (logon screen). The desktop now comes back on the screen by itself within a few seconds.\n- AnyDesk support: the support password is now always set when support is switched on, so a support connection no longer needs to be accepted on the box.\n- Spotify sign-in: the log now records why the sign-in page closed, to help with support.",
-  "installer": "MPS4-Fenix-Setup-20261206.2.exe",
-  "sha256": "798D1D429FC57D9EB0993766C7935C392F1C9FBF817C803F9FBD92F068E7E1F4",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261206.2/MPS4-Fenix-Setup-20261206.2.exe",
+  "version": "20261206.3",
+  "notes": "- Fixed: with a Mono zone set, Pause did not silence the rooms. The last second kept repeating, so playback seemed to resume by itself after half a second. Pause now goes silent and stays silent.\n- Fixed: after Stop or the end of a track, the last second could keep repeating. The output now goes silent.\n- Mono: ticking Mono for a zone now takes effect on the playing track within about 10 seconds. A restart or the next track is no longer needed.",
+  "installer": "MPS4-Fenix-Setup-20261206.3.exe",
+  "sha256": "61AF162BF030B15C517B429D43BED62359167CE1A7C3C91C51640EDF21CA8B56",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261206.3/MPS4-Fenix-Setup-20261206.3.exe",
   "xp": {
-    "version": "20261206.2",
-    "installer": "MPS4-Fenix-Setup-XP-20261206.2.exe",
-    "sha256": "C612AF4851DDA0CD7BE99F34423ED1AEF746DEF56C302A36E2C100A4AEF91D51",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261206.2/MPS4-Fenix-Setup-XP-20261206.2.exe"
+    "version": "20261206.3",
+    "installer": "MPS4-Fenix-Setup-XP-20261206.3.exe",
+    "sha256": "4141CBC7B94E9BC9362301EA71E2DE7BCD79A61AD632AD623387E348E5019A87",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261206.3/MPS4-Fenix-Setup-XP-20261206.3.exe"
   }
 }
