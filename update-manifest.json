@@ -1,13 +1,13 @@
 {
-  "version": "20261206.3",
-  "notes": "- Fixed: with a Mono zone set, Pause did not silence the rooms. The last second kept repeating, so playback seemed to resume by itself after half a second. Pause now goes silent and stays silent.\n- Fixed: after Stop or the end of a track, the last second could keep repeating. The output now goes silent.\n- Mono: ticking Mono for a zone now takes effect on the playing track within about 10 seconds. A restart or the next track is no longer needed.",
-  "installer": "MPS4-Fenix-Setup-20261206.3.exe",
-  "sha256": "61AF162BF030B15C517B429D43BED62359167CE1A7C3C91C51640EDF21CA8B56",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261206.3/MPS4-Fenix-Setup-20261206.3.exe",
+  "version": "20261206.4",
+  "notes": "- Fixed (Windows XP): signing in to Spotify or TIDAL could fail with \"Oops! Something went wrong\", or the sign-in page needed refreshing before it loaded. This happened on networks where the browser\u0027s newer connection type got through and made it crash. The sign-in browser and the Config shortcut now use ordinary connections only.\n- Fixed: an update could stop halfway when the Spotify or TIDAL sign-in window was still open, leaving the configuration pages unable to load. Updates now close that window first.\n- MusicPort on iPhone: the Now Playing screen now matches the original app, with the position bar and the repeat and shuffle buttons. The web apps now load a new version by themselves after an update.",
+  "installer": "MPS4-Fenix-Setup-20261206.4.exe",
+  "sha256": "BC8D537349A9F86E5D6E42F9CE8484A8487C7A8F7ACC53B330869C48B527E425",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261206.4/MPS4-Fenix-Setup-20261206.4.exe",
   "xp": {
-    "version": "20261206.3",
-    "installer": "MPS4-Fenix-Setup-XP-20261206.3.exe",
-    "sha256": "4141CBC7B94E9BC9362301EA71E2DE7BCD79A61AD632AD623387E348E5019A87",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261206.3/MPS4-Fenix-Setup-XP-20261206.3.exe"
+    "version": "20261206.4",
+    "installer": "MPS4-Fenix-Setup-XP-20261206.4.exe",
+    "sha256": "9171C668AB3637EDD0280DE58FC691D91F2D63B57F67C6C2806D45C61608F93B",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261206.4/MPS4-Fenix-Setup-XP-20261206.4.exe"
   }
 }
