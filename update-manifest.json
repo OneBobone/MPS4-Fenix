@@ -1,13 +1,13 @@
 {
-  "version": "20261208.1",
-  "notes": "- Sonos: a Sonos room now shows what the Sonos is playing, and MusicPort offers its menus (Sonos Favorites and playlists) in that room.\n- Sonos: turning off the Sonos room no longer stops a Sonos Connect or Port while other rooms are listening to it. It stops once the last room using it is turned off.\n- Sonos: the Configuration page now recognises a Sonos Connect as a source again.\n- Updates: after a software update, each player returns to the track it was playing, at the same position, and keeps its queue. Other restarts still start the players fresh.",
-  "installer": "MPS4-Fenix-Setup-20261208.1.exe",
-  "sha256": "A14BC75AF8D6EB7A17CD0DC411263D98256561545D40EC3414457757DEC6B3FF",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261208.1/MPS4-Fenix-Setup-20261208.1.exe",
+  "version": "20261209.1",
+  "notes": "- Sonos: Pause now works on a Sonos Connect or Port used as a source.\n- Sonos: Play resumes what the Sonos Connect or Port is playing (for example Spotify) instead of switching it to its line-in.\n- Sonos: picking a favorite or a track from a saved queue in the Sonos menu now plays it. Favorites opens straight on your favorites, and empty folders are no longer listed.\n- Sonos: MusicPort now shows whether the Sonos room is playing, paused or stopped.",
+  "installer": "MPS4-Fenix-Setup-20261209.1.exe",
+  "sha256": "68EBC97E06DBFAC221FCF0AEAF2F08351B7C989E20371849ABEF5BD06E2A7B59",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261209.1/MPS4-Fenix-Setup-20261209.1.exe",
   "xp": {
-    "version": "20261208.1",
-    "installer": "MPS4-Fenix-Setup-XP-20261208.1.exe",
-    "sha256": "EF2B6A66DC2A51DF5E12FF45D413E95BA8203584CC893D324E1F2BE001D21E19",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261208.1/MPS4-Fenix-Setup-XP-20261208.1.exe"
+    "version": "20261209.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261209.1.exe",
+    "sha256": "C277351AD1358E26D0897736316F1ED02E360AFEC8428CFD80CD343D2D41B6A3",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261209.1/MPS4-Fenix-Setup-XP-20261209.1.exe"
   }
 }
