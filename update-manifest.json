@@ -1,13 +1,13 @@
 {
-  "version": "20261209.4",
-  "notes": "- Sonos menu: tracks, playlists, albums and artists now open the usual Play now / Play next / Replace queue / Add to queue choices in all apps.\n- MusicPort: Back works again after playing something from a streaming menu.\n- Sonos: Next and Previous now move through the Sonos queue.\n- Sonos: Shuffle and Repeat now show and change the Sonos\u0027s own setting while it plays its queue.\n- Sonos and other connected players now show their queue position, e.g. \"Sonos: 12 of 78\", with artist, album and track below, like the other music sources.",
-  "installer": "MPS4-Fenix-Setup-20261209.4.exe",
-  "sha256": "1259DBD0A0776DC058F5D249E1E9A1DDF5399D522AAD0938BD0701FB930DE649",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261209.4/MPS4-Fenix-Setup-20261209.4.exe",
+  "version": "20261210.1",
+  "notes": "- Sonos: Next and Previous now use the Sonos\u0027s own skip, so Shuffle and Repeat decide the next track as in the Sonos app.\n- Sonos: Next starts playback again when the Sonos was stopped or paused, and does nothing at the end of the queue instead of failing.\n- HEOS menu: picking a track, album or playlist in the apps now plays it on the HEOS player, with the usual Play now / Play next / Replace queue / Add to queue choices. Albums and playlists get a \"Play all\" row.\n- HEOS: shows the queue position, e.g. \"HEOS: 12 of 78\", and Shuffle and Repeat show and change the HEOS player\u0027s own setting.\n- Config Auxiliary page: a wiring diagram for each assigned device and clearer NuVo input labels.",
+  "installer": "MPS4-Fenix-Setup-20261210.1.exe",
+  "sha256": "75C617D96BB11DB7452193E5D14C0559C7AF399A0E809207549A32996AB41151",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261210.1/MPS4-Fenix-Setup-20261210.1.exe",
   "xp": {
-    "version": "20261209.4",
-    "installer": "MPS4-Fenix-Setup-XP-20261209.4.exe",
-    "sha256": "6AF2E3D1D25A2A9006A67D9E8B65534997A01E203979D1BCF22F95D8EFE3FA7C",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261209.4/MPS4-Fenix-Setup-XP-20261209.4.exe"
+    "version": "20261210.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261210.1.exe",
+    "sha256": "07E4B56A8ED9C242D3A0EAD28C70B79506D8F2AFDDA6779A08D6F3E4B832402A",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261210.1/MPS4-Fenix-Setup-XP-20261210.1.exe"
   }
 }
