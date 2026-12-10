@@ -1,13 +1,13 @@
 {
-  "version": "20261210.1",
-  "notes": "- Sonos: Next and Previous now use the Sonos\u0027s own skip, so Shuffle and Repeat decide the next track as in the Sonos app.\n- Sonos: Next starts playback again when the Sonos was stopped or paused, and does nothing at the end of the queue instead of failing.\n- HEOS menu: picking a track, album or playlist in the apps now plays it on the HEOS player, with the usual Play now / Play next / Replace queue / Add to queue choices. Albums and playlists get a \"Play all\" row.\n- HEOS: shows the queue position, e.g. \"HEOS: 12 of 78\", and Shuffle and Repeat show and change the HEOS player\u0027s own setting.\n- Config Auxiliary page: a wiring diagram for each assigned device and clearer NuVo input labels.",
-  "installer": "MPS4-Fenix-Setup-20261210.1.exe",
-  "sha256": "75C617D96BB11DB7452193E5D14C0559C7AF399A0E809207549A32996AB41151",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261210.1/MPS4-Fenix-Setup-20261210.1.exe",
+  "version": "20261211.1",
+  "notes": "- New installer for Windows XP and Windows 7: MPS4-Fenix-Installer.exe replaces MPS4-Fenix-Installer-XP.exe. Run it on a PC on the same network, enter the MPS4\u0027s address and follow Check, Install. It shows each step as it goes and opens the details if something fails.\n- Windows XP: the first install now keeps a full safety copy of the original software and its settings. \"Restore original\" in the installer puts the MPS4 back exactly as it was, settings included.\n- Windows XP: installing on an MPS4 that still has its original factory software no longer stops at \"saving the MCS settings\".\n- Yamaha MusicCast: shuffle and repeat now work from the apps where the unit supports them.\n- Configuration, Aux page: choosing CCA now selects the Chromecast Audio that was found on the network and fills in its address. On iPad, choices that do not belong to the selected type are greyed out.",
+  "installer": "MPS4-Fenix-Setup-20261211.1.exe",
+  "sha256": "9A51A456913C5275B905E298A029883A78CA05BB7780E4E7254B82074ADF7FDC",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261211.1/MPS4-Fenix-Setup-20261211.1.exe",
   "xp": {
-    "version": "20261210.1",
-    "installer": "MPS4-Fenix-Setup-XP-20261210.1.exe",
-    "sha256": "07E4B56A8ED9C242D3A0EAD28C70B79506D8F2AFDDA6779A08D6F3E4B832402A",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261210.1/MPS4-Fenix-Setup-XP-20261210.1.exe"
+    "version": "20261211.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261211.1.exe",
+    "sha256": "309792A406261233A28DC8D4DD954F7223629C8787050030290DD6FDA9AD1723",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261211.1/MPS4-Fenix-Setup-XP-20261211.1.exe"
   }
 }
