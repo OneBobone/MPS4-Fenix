@@ -1,13 +1,13 @@
 {
-  "version": "20261211.1",
-  "notes": "- New installer for Windows XP and Windows 7: MPS4-Fenix-Installer.exe replaces MPS4-Fenix-Installer-XP.exe. Run it on a PC on the same network, enter the MPS4\u0027s address and follow Check, Install. It shows each step as it goes and opens the details if something fails.\n- Windows XP: the first install now keeps a full safety copy of the original software and its settings. \"Restore original\" in the installer puts the MPS4 back exactly as it was, settings included.\n- Windows XP: installing on an MPS4 that still has its original factory software no longer stops at \"saving the MCS settings\".\n- Yamaha MusicCast: shuffle and repeat now work from the apps where the unit supports them.\n- Configuration, Aux page: choosing CCA now selects the Chromecast Audio that was found on the network and fills in its address. On iPad, choices that do not belong to the selected type are greyed out.",
-  "installer": "MPS4-Fenix-Setup-20261211.1.exe",
-  "sha256": "9A51A456913C5275B905E298A029883A78CA05BB7780E4E7254B82074ADF7FDC",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261211.1/MPS4-Fenix-Setup-20261211.1.exe",
+  "version": "20261211.2",
+  "notes": "- Configuration, Library tab: new \"Upload to Content\" button. Upload music files, cover pictures and playlists from your computer or iPad straight into the MPS4\u0027s music folder; on a computer you can also upload a whole folder with its subfolders. New tracks appear in the library by themselves within about a minute. Existing files are only replaced if you tick Replace.",
+  "installer": "MPS4-Fenix-Setup-20261211.2.exe",
+  "sha256": "E92FED46B17CD5A5BA65A169AC681EBEADE633EF37FB32A491399900F2C1A0C2",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261211.2/MPS4-Fenix-Setup-20261211.2.exe",
   "xp": {
-    "version": "20261211.1",
-    "installer": "MPS4-Fenix-Setup-XP-20261211.1.exe",
-    "sha256": "309792A406261233A28DC8D4DD954F7223629C8787050030290DD6FDA9AD1723",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261211.1/MPS4-Fenix-Setup-XP-20261211.1.exe"
+    "version": "20261211.2",
+    "installer": "MPS4-Fenix-Setup-XP-20261211.2.exe",
+    "sha256": "726B0DC4CEF592FDFDE76F8B5B4FED28CC62ECA9574D6404CB09FDF000852E99",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261211.2/MPS4-Fenix-Setup-XP-20261211.2.exe"
   }
 }
