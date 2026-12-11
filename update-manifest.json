@@ -1,13 +1,13 @@
 {
-  "version": "20261211.3",
-  "notes": "- TuneBridge: when the system has a Sonos auxiliary source, Sonos appears in the Music tab with its own logo and opens the Sonos Favorites and Saved Queues.\n- TuneBridge: picking from the Sonos menu moves the zone to the Sonos input and plays it there; the Sonos input is no longer listed separately as a line-in.",
-  "installer": "MPS4-Fenix-Setup-20261211.3.exe",
-  "sha256": "2383EBEA8463DF1E94B8A1D8F00D0364E4A46F3121711A637E74481D2881C004",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261211.3/MPS4-Fenix-Setup-20261211.3.exe",
+  "version": "20261212.1",
+  "notes": "- TuneBridge: HEOS, Onkyo/Pioneer/Integra, Denon/Marantz and Yamaha now appear in the services list, like Sonos. Picking one switches the room to that device\u0027s input.\n- Receivers (Onkyo/Pioneer/Integra, Denon/Marantz, Yamaha): a new menu in every app lists the receiver\u0027s own inputs and a Power on/off control.\n- TuneBridge: recently played items, favorites and stations started while the room is on a HEOS, Sonos, tuner or receiver input now play on a free MCS player, and the room follows. Before, they failed with \"Specified method is not supported\".\n- HEOS rooms now turn on and off with the HEOS speaker, as Sonos rooms already do.",
+  "installer": "MPS4-Fenix-Setup-20261212.1.exe",
+  "sha256": "9FEE74F888835F6F7DA169002156D4811448401EE761B6A86A85D49BF5A395C1",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261212.1/MPS4-Fenix-Setup-20261212.1.exe",
   "xp": {
-    "version": "20261211.3",
-    "installer": "MPS4-Fenix-Setup-XP-20261211.3.exe",
-    "sha256": "CB1217EA674027E4BB28EBC6A38EAA39E6F3900828618B66E69C5F75D7B955F5",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261211.3/MPS4-Fenix-Setup-XP-20261211.3.exe"
+    "version": "20261212.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261212.1.exe",
+    "sha256": "3099DECC5408CD7F8BFA172AE495349D04DC3E657A82AA5E7052F725DF063D3F",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261212.1/MPS4-Fenix-Setup-XP-20261212.1.exe"
   }
 }
