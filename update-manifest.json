@@ -1,13 +1,13 @@
 {
-  "version": "20261211.2",
-  "notes": "- Configuration, Library tab: new \"Upload to Content\" button. Upload music files, cover pictures and playlists from your computer or iPad straight into the MPS4\u0027s music folder; on a computer you can also upload a whole folder with its subfolders. New tracks appear in the library by themselves within about a minute. Existing files are only replaced if you tick Replace.",
-  "installer": "MPS4-Fenix-Setup-20261211.2.exe",
-  "sha256": "E92FED46B17CD5A5BA65A169AC681EBEADE633EF37FB32A491399900F2C1A0C2",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261211.2/MPS4-Fenix-Setup-20261211.2.exe",
+  "version": "20261211.3",
+  "notes": "- TuneBridge: when the system has a Sonos auxiliary source, Sonos appears in the Music tab with its own logo and opens the Sonos Favorites and Saved Queues.\n- TuneBridge: picking from the Sonos menu moves the zone to the Sonos input and plays it there; the Sonos input is no longer listed separately as a line-in.",
+  "installer": "MPS4-Fenix-Setup-20261211.3.exe",
+  "sha256": "2383EBEA8463DF1E94B8A1D8F00D0364E4A46F3121711A637E74481D2881C004",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261211.3/MPS4-Fenix-Setup-20261211.3.exe",
   "xp": {
-    "version": "20261211.2",
-    "installer": "MPS4-Fenix-Setup-XP-20261211.2.exe",
-    "sha256": "726B0DC4CEF592FDFDE76F8B5B4FED28CC62ECA9574D6404CB09FDF000852E99",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261211.2/MPS4-Fenix-Setup-XP-20261211.2.exe"
+    "version": "20261211.3",
+    "installer": "MPS4-Fenix-Setup-XP-20261211.3.exe",
+    "sha256": "CB1217EA674027E4BB28EBC6A38EAA39E6F3900828618B66E69C5F75D7B955F5",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261211.3/MPS4-Fenix-Setup-XP-20261211.3.exe"
   }
 }
