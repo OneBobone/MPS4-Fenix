@@ -1,13 +1,13 @@
 {
-  "version": "20261212.2",
-  "notes": "- Sources and Aux pages: giving a NuVo input to an MCS player on the Sources page now frees that input from the auxiliary system that had it. Before, both stayed on the input and the Aux page kept showing the old device.\n- Aux page: Save restarts MCS once instead of twice and comes back much sooner. A Save with nothing changed no longer restarts MCS, and the Save button can no longer be pressed twice.\n- Configuration pages: a save could be lost, or a page could hang and fail with \"Timeout\", when two pages talked to the server at the same time.",
-  "installer": "MPS4-Fenix-Setup-20261212.2.exe",
-  "sha256": "5F68A981F35E2DDFD4729C3F1AB995C5D35821F2D2481CDBC9E321252257764C",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261212.2/MPS4-Fenix-Setup-20261212.2.exe",
+  "version": "20261212.3",
+  "notes": "- Sources and Aux pages: Save now shows its progress: Saving, Restarting, Configuring and Ready. During Configuring it ticks off the NuVo link, the players and the NuVo menus. Ready means the apps can connect again. A save that needs no restart says so.\n- Firmware update: a fourth bar, Configuring, with the same three ticks. \"Update complete\" now appears only when the apps can connect, not when the server has just started.\n- Aux page: long device names no longer push the source box past the edge of the page.\n- Aux page: an input with no source assigned is shown with its NuVo name (\"Source 6\"), no longer as a NuVo tuner.",
+  "installer": "MPS4-Fenix-Setup-20261212.3.exe",
+  "sha256": "2B7F8B319F4567270B723878671FDE4E2EFB5E35FF58F18CEA93F8D46E545127",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261212.3/MPS4-Fenix-Setup-20261212.3.exe",
   "xp": {
-    "version": "20261212.2",
-    "installer": "MPS4-Fenix-Setup-XP-20261212.2.exe",
-    "sha256": "3BF2EB9BCD2DCE6D3D4CF3B3ADC72CDD83239625BD357F2DCEEF83ACE92A1F02",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261212.2/MPS4-Fenix-Setup-XP-20261212.2.exe"
+    "version": "20261212.3",
+    "installer": "MPS4-Fenix-Setup-XP-20261212.3.exe",
+    "sha256": "EFFC7F0BF9BCA2BEA56D145386518206BF9B72C4AD2D4AF6448FC639690E1EC4",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261212.3/MPS4-Fenix-Setup-XP-20261212.3.exe"
   }
 }
