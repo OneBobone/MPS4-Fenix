@@ -1,13 +1,13 @@
 {
-  "version": "20261212.1",
-  "notes": "- TuneBridge: HEOS, Onkyo/Pioneer/Integra, Denon/Marantz and Yamaha now appear in the services list, like Sonos. Picking one switches the room to that device\u0027s input.\n- Receivers (Onkyo/Pioneer/Integra, Denon/Marantz, Yamaha): a new menu in every app lists the receiver\u0027s own inputs and a Power on/off control.\n- TuneBridge: recently played items, favorites and stations started while the room is on a HEOS, Sonos, tuner or receiver input now play on a free MCS player, and the room follows. Before, they failed with \"Specified method is not supported\".\n- HEOS rooms now turn on and off with the HEOS speaker, as Sonos rooms already do.",
-  "installer": "MPS4-Fenix-Setup-20261212.1.exe",
-  "sha256": "9FEE74F888835F6F7DA169002156D4811448401EE761B6A86A85D49BF5A395C1",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261212.1/MPS4-Fenix-Setup-20261212.1.exe",
+  "version": "20261212.2",
+  "notes": "- Sources and Aux pages: giving a NuVo input to an MCS player on the Sources page now frees that input from the auxiliary system that had it. Before, both stayed on the input and the Aux page kept showing the old device.\n- Aux page: Save restarts MCS once instead of twice and comes back much sooner. A Save with nothing changed no longer restarts MCS, and the Save button can no longer be pressed twice.\n- Configuration pages: a save could be lost, or a page could hang and fail with \"Timeout\", when two pages talked to the server at the same time.",
+  "installer": "MPS4-Fenix-Setup-20261212.2.exe",
+  "sha256": "5F68A981F35E2DDFD4729C3F1AB995C5D35821F2D2481CDBC9E321252257764C",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261212.2/MPS4-Fenix-Setup-20261212.2.exe",
   "xp": {
-    "version": "20261212.1",
-    "installer": "MPS4-Fenix-Setup-XP-20261212.1.exe",
-    "sha256": "3099DECC5408CD7F8BFA172AE495349D04DC3E657A82AA5E7052F725DF063D3F",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261212.1/MPS4-Fenix-Setup-XP-20261212.1.exe"
+    "version": "20261212.2",
+    "installer": "MPS4-Fenix-Setup-XP-20261212.2.exe",
+    "sha256": "3BF2EB9BCD2DCE6D3D4CF3B3ADC72CDD83239625BD357F2DCEEF83ACE92A1F02",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261212.2/MPS4-Fenix-Setup-XP-20261212.2.exe"
   }
 }
