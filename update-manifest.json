@@ -1,13 +1,13 @@
 {
-  "version": "20261212.3",
-  "notes": "- Sources and Aux pages: Save now shows its progress: Saving, Restarting, Configuring and Ready. During Configuring it ticks off the NuVo link, the players and the NuVo menus. Ready means the apps can connect again. A save that needs no restart says so.\n- Firmware update: a fourth bar, Configuring, with the same three ticks. \"Update complete\" now appears only when the apps can connect, not when the server has just started.\n- Aux page: long device names no longer push the source box past the edge of the page.\n- Aux page: an input with no source assigned is shown with its NuVo name (\"Source 6\"), no longer as a NuVo tuner.",
-  "installer": "MPS4-Fenix-Setup-20261212.3.exe",
-  "sha256": "2B7F8B319F4567270B723878671FDE4E2EFB5E35FF58F18CEA93F8D46E545127",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261212.3/MPS4-Fenix-Setup-20261212.3.exe",
+  "version": "20261213.1",
+  "notes": "- Configuration, Sources and Auxiliary tabs: after Save, a progress panel now shows Saving, Restarting and Configuring until MCS is ready and the apps can connect, with checks for the NuVo link, the players and the NuVo menus. The NuVo menus can follow a little later on Windows XP; the panel then says so.\n- Configuration, Software tab: after an update, a fourth bar, Configuring, shows when the server is ready again. The time estimate for a first update now starts at 90 seconds.\n- Configuration pages: the browser now always picks up the new page code after an update, without clearing its cache.\n- Configuration: a Save made while MCS is still restarting from the previous one is no longer reported as failed.\n- Windows XP: the Remote sign-in no longer asks whether Supermium should be the default browser.",
+  "installer": "MPS4-Fenix-Setup-20261213.1.exe",
+  "sha256": "424B24BA0E4C2268589FBEAA9D831E8BAA6811D2F5F2607E1F43B181E5015315",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261213.1/MPS4-Fenix-Setup-20261213.1.exe",
   "xp": {
-    "version": "20261212.3",
-    "installer": "MPS4-Fenix-Setup-XP-20261212.3.exe",
-    "sha256": "EFFC7F0BF9BCA2BEA56D145386518206BF9B72C4AD2D4AF6448FC639690E1EC4",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261212.3/MPS4-Fenix-Setup-XP-20261212.3.exe"
+    "version": "20261213.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261213.1.exe",
+    "sha256": "5086B68297ACD7BCB137F947A83437827E13FDE68F88D293E0DEEA8CCAE2B649",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261213.1/MPS4-Fenix-Setup-XP-20261213.1.exe"
   }
 }
