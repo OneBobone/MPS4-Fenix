@@ -1,13 +1,13 @@
 {
-  "version": "20261213.2",
-  "notes": "- Update and save progress: the Configuring bar now moves smoothly instead of stalling and jumping.\n- Each server learns how long it takes to get ready, so the bar fits slower servers such as XP.\n- The Installing estimate now matches the time the bar actually shows.",
-  "installer": "MPS4-Fenix-Setup-20261213.2.exe",
-  "sha256": "2153EF02D64D19A7C54B51DF02F4F12B4821281C9B8525D25482F838717B9C2A",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261213.2/MPS4-Fenix-Setup-20261213.2.exe",
+  "version": "20261213.3",
+  "notes": "- Spotify sign-in works again with the newest Chrome on Windows 10.\n- A Sonos used as a source now pauses when the last NuVo zone listening to it is turned off.",
+  "installer": "MPS4-Fenix-Setup-20261213.3.exe",
+  "sha256": "6B4D6507AFD99203CA4E4CA6AEBEFC48D63B23925D38503B28CF3F7601826214",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261213.3/MPS4-Fenix-Setup-20261213.3.exe",
   "xp": {
-    "version": "20261213.2",
-    "installer": "MPS4-Fenix-Setup-XP-20261213.2.exe",
-    "sha256": "0B1F3A3E827A093C8A83A6E68F583DA1598EE726516D0D08BC7D152AB4E41C77",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261213.2/MPS4-Fenix-Setup-XP-20261213.2.exe"
+    "version": "20261213.3",
+    "installer": "MPS4-Fenix-Setup-XP-20261213.3.exe",
+    "sha256": "E3626D8E9D45A988356F3E3869C23939FCE1E7AE819A12965B52DDC3D04B3487",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261213.3/MPS4-Fenix-Setup-XP-20261213.3.exe"
   }
 }
