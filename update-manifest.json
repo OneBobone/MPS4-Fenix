@@ -1,13 +1,13 @@
 {
-  "version": "20261213.1",
-  "notes": "- Configuration, Sources and Auxiliary tabs: after Save, a progress panel now shows Saving, Restarting and Configuring until MCS is ready and the apps can connect, with checks for the NuVo link, the players and the NuVo menus. The NuVo menus can follow a little later on Windows XP; the panel then says so.\n- Configuration, Software tab: after an update, a fourth bar, Configuring, shows when the server is ready again. The time estimate for a first update now starts at 90 seconds.\n- Configuration pages: the browser now always picks up the new page code after an update, without clearing its cache.\n- Configuration: a Save made while MCS is still restarting from the previous one is no longer reported as failed.\n- Windows XP: the Remote sign-in no longer asks whether Supermium should be the default browser.",
-  "installer": "MPS4-Fenix-Setup-20261213.1.exe",
-  "sha256": "424B24BA0E4C2268589FBEAA9D831E8BAA6811D2F5F2607E1F43B181E5015315",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261213.1/MPS4-Fenix-Setup-20261213.1.exe",
+  "version": "20261213.2",
+  "notes": "- Update and save progress: the Configuring bar now moves smoothly instead of stalling and jumping.\n- Each server learns how long it takes to get ready, so the bar fits slower servers such as XP.\n- The Installing estimate now matches the time the bar actually shows.",
+  "installer": "MPS4-Fenix-Setup-20261213.2.exe",
+  "sha256": "2153EF02D64D19A7C54B51DF02F4F12B4821281C9B8525D25482F838717B9C2A",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261213.2/MPS4-Fenix-Setup-20261213.2.exe",
   "xp": {
-    "version": "20261213.1",
-    "installer": "MPS4-Fenix-Setup-XP-20261213.1.exe",
-    "sha256": "5086B68297ACD7BCB137F947A83437827E13FDE68F88D293E0DEEA8CCAE2B649",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261213.1/MPS4-Fenix-Setup-XP-20261213.1.exe"
+    "version": "20261213.2",
+    "installer": "MPS4-Fenix-Setup-XP-20261213.2.exe",
+    "sha256": "0B1F3A3E827A093C8A83A6E68F583DA1598EE726516D0D08BC7D152AB4E41C77",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261213.2/MPS4-Fenix-Setup-XP-20261213.2.exe"
   }
 }
