@@ -1,13 +1,13 @@
 {
-  "version": "20261213.3",
-  "notes": "- Spotify sign-in works again with the newest Chrome on Windows 10.\n- A Sonos used as a source now pauses when the last NuVo zone listening to it is turned off.",
-  "installer": "MPS4-Fenix-Setup-20261213.3.exe",
-  "sha256": "6B4D6507AFD99203CA4E4CA6AEBEFC48D63B23925D38503B28CF3F7601826214",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261213.3/MPS4-Fenix-Setup-20261213.3.exe",
+  "version": "20261216.1",
+  "notes": "- A receiver or speaker set up as a room keeps its own volume when MCS starts. Before, it could jump to 50.\n- Choosing a receiver on a NuVo wall control now turns on the receiver\u0027s Zone 2 output, so the sound comes through.\n- Spotify Connect turns on only the zone you choose, also right after a restart.\n- The Auxiliary page is clearer: it lists only the inputs your receiver has, by name, and explains what the choices do.\n- Upload to Content: the button is now called \"Start upload\", and file sizes stay on one line.",
+  "installer": "MPS4-Fenix-Setup-20261216.1.exe",
+  "sha256": "C83D535AE9A78428FABE46BE838645C563EFA27F5E066B485418FE2A3B2BB962",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261216.1/MPS4-Fenix-Setup-20261216.1.exe",
   "xp": {
-    "version": "20261213.3",
-    "installer": "MPS4-Fenix-Setup-XP-20261213.3.exe",
-    "sha256": "E3626D8E9D45A988356F3E3869C23939FCE1E7AE819A12965B52DDC3D04B3487",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261213.3/MPS4-Fenix-Setup-XP-20261213.3.exe"
+    "version": "20261216.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261216.1.exe",
+    "sha256": "C61AA0CBD96E629E65E1C1BB5372FD28F2066507D49435E5901BB0DA8DED5E05",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261216.1/MPS4-Fenix-Setup-XP-20261216.1.exe"
   }
 }
