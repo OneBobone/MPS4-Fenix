@@ -1,13 +1,13 @@
 {
-  "version": "20261216.1",
-  "notes": "- A receiver or speaker set up as a room keeps its own volume when MCS starts. Before, it could jump to 50.\n- Choosing a receiver on a NuVo wall control now turns on the receiver\u0027s Zone 2 output, so the sound comes through.\n- Spotify Connect turns on only the zone you choose, also right after a restart.\n- The Auxiliary page is clearer: it lists only the inputs your receiver has, by name, and explains what the choices do.\n- Upload to Content: the button is now called \"Start upload\", and file sizes stay on one line.",
-  "installer": "MPS4-Fenix-Setup-20261216.1.exe",
-  "sha256": "C83D535AE9A78428FABE46BE838645C563EFA27F5E066B485418FE2A3B2BB962",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261216.1/MPS4-Fenix-Setup-20261216.1.exe",
+  "version": "20261216.2",
+  "notes": "- Auxiliary page: all settings for one device are now kept together in one box, including its Sonos or HEOS rooms.\n- Auxiliary page: only choices that make sense are offered. A Sonos Port, Sonos Connect or HEOS Link is a source for the NuVo and no longer offered as a room, and ordinary speakers are no longer offered as a source. A Port or Link already saved as a room is kept until you untick it.\n- Denon and Marantz receivers with HEOS: the receiver\u0027s network address is filled in by itself when HEOS reports it.\n- The receiver input that a NuVo zone is wired to is no longer shown in the receiver\u0027s menu, since it only plays that zone\u0027s own music.",
+  "installer": "MPS4-Fenix-Setup-20261216.2.exe",
+  "sha256": "9255A6BED004BEF798A1DA3B8078610ED3853F43DE23E94DD5737D18B0C62D1B",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261216.2/MPS4-Fenix-Setup-20261216.2.exe",
   "xp": {
-    "version": "20261216.1",
-    "installer": "MPS4-Fenix-Setup-XP-20261216.1.exe",
-    "sha256": "C61AA0CBD96E629E65E1C1BB5372FD28F2066507D49435E5901BB0DA8DED5E05",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261216.1/MPS4-Fenix-Setup-XP-20261216.1.exe"
+    "version": "20261216.2",
+    "installer": "MPS4-Fenix-Setup-XP-20261216.2.exe",
+    "sha256": "C8408FC544D6BCC0960A7FCD364B4648B797FE5452F31E79559697E22868CCBB",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261216.2/MPS4-Fenix-Setup-XP-20261216.2.exe"
   }
 }
