@@ -1,13 +1,13 @@
 {
-  "version": "20261216.3",
-  "notes": "- Auxiliary page: the rooms a receiver serves now have their own names. Give the main speakers a room name such as \"TV room\"; the receiver keeps its own name as a source. Left empty, the room uses the receiver\u0027s name as before. On an Onkyo, Zone 2 and Zone 3 can be named too.\n- Fixed: a receiver, HEOS or Sonos connection could occasionally stop working when MCS started, and stay away until the next restart.",
-  "installer": "MPS4-Fenix-Setup-20261216.3.exe",
-  "sha256": "E74CB3547AB1B87C533A21C966A93A976010A21B2296868B7C4959B392EFA798",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261216.3/MPS4-Fenix-Setup-20261216.3.exe",
+  "version": "20261217.1",
+  "notes": "Receivers\n- A receiver that is in use is no longer switched off after 30 minutes.\n- Switching off the last NuVo zone no longer switches off a receiver that is on in its own room.\n- Wall controls show the receiver\u0027s name instead of its network address.\n\nTuneBridge\n- The recently played list now includes albums and playlists, whichever app started them. Radio stations are listed as before.\n- The Library tile is gone from the list of services. The library itself is where it was.\n\nMusicPort\n- The icons no longer show as empty boxes on Windows XP.",
+  "installer": "MPS4-Fenix-Setup-20261217.1.exe",
+  "sha256": "A94FD02F1856DA39C36254D325837A4DB86EEBB2257D4788EAE443DE48603A3C",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261217.1/MPS4-Fenix-Setup-20261217.1.exe",
   "xp": {
-    "version": "20261216.3",
-    "installer": "MPS4-Fenix-Setup-XP-20261216.3.exe",
-    "sha256": "BB06C288FA72EB5AC25B46FF05E193A3D2906C8A97FE7A9E51D0F8E70A1D819F",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261216.3/MPS4-Fenix-Setup-XP-20261216.3.exe"
+    "version": "20261217.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261217.1.exe",
+    "sha256": "752B19FCC0699D8317AC712958DDC9D25DA8BDAA38C80010FAB79AD31DA51691",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261217.1/MPS4-Fenix-Setup-XP-20261217.1.exe"
   }
 }
