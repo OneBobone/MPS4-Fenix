@@ -1,13 +1,13 @@
 {
-  "version": "20261217.1",
-  "notes": "Receivers\n- A receiver that is in use is no longer switched off after 30 minutes.\n- Switching off the last NuVo zone no longer switches off a receiver that is on in its own room.\n- Wall controls show the receiver\u0027s name instead of its network address.\n\nTuneBridge\n- The recently played list now includes albums and playlists, whichever app started them. Radio stations are listed as before.\n- The Library tile is gone from the list of services. The library itself is where it was.\n\nMusicPort\n- The icons no longer show as empty boxes on Windows XP.",
-  "installer": "MPS4-Fenix-Setup-20261217.1.exe",
-  "sha256": "A94FD02F1856DA39C36254D325837A4DB86EEBB2257D4788EAE443DE48603A3C",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261217.1/MPS4-Fenix-Setup-20261217.1.exe",
+  "version": "20261218.1",
+  "notes": "Receivers (Onkyo, Pioneer, Integra, Denon, Marantz, Yamaha):\n- A receiver is now a simple one-tap source for the NuVo zones. Zones only wake and release its Zone 2 output and never switch the receiver itself on or off.\n- New \"Main speakers\" option on the Auxiliary page: untick it to use a receiver only as a source, without its own room in the apps.\n- The receiver\u0027s own room shows its input menu with a check mark on the current input.\n\nApps:\n- Nuvo Connect and receivers now show under \"Other\" in Mirage and iOS MusicPort, matching \"External source\" in TuneBridge.\n- Mirage and iOS MusicPort no longer keep loading forever on a source without streaming services.\n- In Mirage, opening Library, Playlists or Favorites while a zone plays an \"Other\" source moves the zone to a free MCS player.\n- MusicPort no longer shows \"Loading...\" when a source has nothing to stream.\n\nSettings:\n- The log upload address is kept after a restart or update.",
+  "installer": "MPS4-Fenix-Setup-20261218.1.exe",
+  "sha256": "065D0E1236ECB3D71B755A0C5EC390275A9F52279F8BA9B76352D8A0B2C5B4FA",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261218.1/MPS4-Fenix-Setup-20261218.1.exe",
   "xp": {
-    "version": "20261217.1",
-    "installer": "MPS4-Fenix-Setup-XP-20261217.1.exe",
-    "sha256": "752B19FCC0699D8317AC712958DDC9D25DA8BDAA38C80010FAB79AD31DA51691",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261217.1/MPS4-Fenix-Setup-XP-20261217.1.exe"
+    "version": "20261218.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261218.1.exe",
+    "sha256": "58E60A42D6F7F12286C064BB42B4DD209085B78FA6741E77F564756AE46FCD9A",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261218.1/MPS4-Fenix-Setup-XP-20261218.1.exe"
   }
 }
