@@ -1,13 +1,13 @@
 {
-  "version": "20261218.1",
-  "notes": "Receivers (Onkyo, Pioneer, Integra, Denon, Marantz, Yamaha):\n- A receiver is now a simple one-tap source for the NuVo zones. Zones only wake and release its Zone 2 output and never switch the receiver itself on or off.\n- New \"Main speakers\" option on the Auxiliary page: untick it to use a receiver only as a source, without its own room in the apps.\n- The receiver\u0027s own room shows its input menu with a check mark on the current input.\n\nApps:\n- Nuvo Connect and receivers now show under \"Other\" in Mirage and iOS MusicPort, matching \"External source\" in TuneBridge.\n- Mirage and iOS MusicPort no longer keep loading forever on a source without streaming services.\n- In Mirage, opening Library, Playlists or Favorites while a zone plays an \"Other\" source moves the zone to a free MCS player.\n- MusicPort no longer shows \"Loading...\" when a source has nothing to stream.\n\nSettings:\n- The log upload address is kept after a restart or update.",
-  "installer": "MPS4-Fenix-Setup-20261218.1.exe",
-  "sha256": "065D0E1236ECB3D71B755A0C5EC390275A9F52279F8BA9B76352D8A0B2C5B4FA",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261218.1/MPS4-Fenix-Setup-20261218.1.exe",
+  "version": "20261219.1",
+  "notes": "What\u0027s new\n\nTuneBridge\n- iHeartRadio stations in Recently played and My Stations show their station logo again, also after a restart of the server.\n- Service folders such as iHeartRadio Favorites and Recent Stations show the service logo instead of an empty tile.\n- Pictures for lists that are still loading appear once they are ready instead of staying blank.\n- Large album covers load much faster.\n- New Pandora and SiriusXM badges, and a clearer KKBOX badge.\n\nConfig page\n- The Clients section now lists the recommended smartphone apps (TuneBridge 2.0 for iPhone and Android, MusicPort for iPad) with links to the App Store and Google Play, and the web apps (MusicPort, Fenix, CasaNova, Mirage) with instructions for adding them to a phone\u0027s home screen.",
+  "installer": "MPS4-Fenix-Setup-20261219.1.exe",
+  "sha256": "3C5671E56746B2D00F83F8B99A90ADC022012DDD037CA61D9469735172CAA45F",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261219.1/MPS4-Fenix-Setup-20261219.1.exe",
   "xp": {
-    "version": "20261218.1",
-    "installer": "MPS4-Fenix-Setup-XP-20261218.1.exe",
-    "sha256": "58E60A42D6F7F12286C064BB42B4DD209085B78FA6741E77F564756AE46FCD9A",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261218.1/MPS4-Fenix-Setup-XP-20261218.1.exe"
+    "version": "20261219.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261219.1.exe",
+    "sha256": "935BFA97AFE89D5EECBB1C6EB98A2649F53D11A6712ACFE05A7ED063412F4300",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261219.1/MPS4-Fenix-Setup-XP-20261219.1.exe"
   }
 }
