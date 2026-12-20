@@ -1,13 +1,13 @@
 {
-  "version": "20261220.1",
-  "notes": "- AirPlay 2 replaces AirPlay 1: every zone appears in the AirPlay menu as its own speaker, under the zone\u0027s display name.\n- AirPlay 2 now also works on Windows XP.\n- AirPlay 2 shows title, artist, album art and track position, and play, pause and next work both from the app and from MCS.\n- The volume slider in the sending app sets the zone volume over its full range; connecting never turns a zone up.\n- Turning a zone off or switching it to another source ends the AirPlay session.\n- On multichannel sound cards each player plays on its own pair of channels.\n- Spotify Connect shows accented and non-Latin track names correctly.",
-  "installer": "MPS4-Fenix-Setup-20261220.1.exe",
-  "sha256": "4B672624E45EE6E7E32CD0D598353F22735777DB3E4C7ADD39CEFCCD65F96EAA",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261220.1/MPS4-Fenix-Setup-20261220.1.exe",
+  "version": "20261220.2",
+  "notes": "- AirPlay 2: steadier track position in remote apps, without jumps or resets at track changes.\n- AirPlay 2: new album art and track details show for every track.\n- AirPlay 2: play, pause, next and previous from remote apps respond promptly.\n- AirPlay 2: a pause on the sending device shows sooner in remote apps.",
+  "installer": "MPS4-Fenix-Setup-20261220.2.exe",
+  "sha256": "91BD627FED16C7A7082AD04DBFC08700B40E2683BC4A37162EB6CF71E64C387C",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261220.2/MPS4-Fenix-Setup-20261220.2.exe",
   "xp": {
-    "version": "20261220.1",
-    "installer": "MPS4-Fenix-Setup-XP-20261220.1.exe",
-    "sha256": "C6810898AA949C813A9E6B07AF2F211A54D78D09C2DB25923DBF9C1B833CB10C",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261220.1/MPS4-Fenix-Setup-XP-20261220.1.exe"
+    "version": "20261220.2",
+    "installer": "MPS4-Fenix-Setup-XP-20261220.2.exe",
+    "sha256": "92C354491D6DB307C49BC91FDAACD8BE3AD1AA5B4C4CC155E83F999225925D6F",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261220.2/MPS4-Fenix-Setup-XP-20261220.2.exe"
   }
 }
