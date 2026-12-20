@@ -1,13 +1,13 @@
 {
-  "version": "20261220.2",
-  "notes": "- AirPlay 2: steadier track position in remote apps, without jumps or resets at track changes.\n- AirPlay 2: new album art and track details show for every track.\n- AirPlay 2: play, pause, next and previous from remote apps respond promptly.\n- AirPlay 2: a pause on the sending device shows sooner in remote apps.",
-  "installer": "MPS4-Fenix-Setup-20261220.2.exe",
-  "sha256": "91BD627FED16C7A7082AD04DBFC08700B40E2683BC4A37162EB6CF71E64C387C",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261220.2/MPS4-Fenix-Setup-20261220.2.exe",
+  "version": "20261220.3",
+  "notes": "- AirPlay 2: Shuffle and Repeat from remote apps reach the sending app, and changes made on the sending device show in remote apps.\n- AirPlay 2: pause and resume show sooner in remote apps and zone displays, and brief stops between tracks no longer show as a pause.\n- AirPlay 2: artist, title and album no longer carry extra notes such as \"Video available\" after a bullet.\n- AirPlay 2: fixed a fault where the receiver could keep the computer busy after a connection dropped.",
+  "installer": "MPS4-Fenix-Setup-20261220.3.exe",
+  "sha256": "71416BE006197D863E276EA2236687F275098D46FE54DF0674D4DC7DD3957CCC",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261220.3/MPS4-Fenix-Setup-20261220.3.exe",
   "xp": {
-    "version": "20261220.2",
-    "installer": "MPS4-Fenix-Setup-XP-20261220.2.exe",
-    "sha256": "92C354491D6DB307C49BC91FDAACD8BE3AD1AA5B4C4CC155E83F999225925D6F",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261220.2/MPS4-Fenix-Setup-XP-20261220.2.exe"
+    "version": "20261220.3",
+    "installer": "MPS4-Fenix-Setup-XP-20261220.3.exe",
+    "sha256": "E8E249CB35AE020AAAADB46E3D9CF543E628685004EEF2873380CECFB28DADED",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261220.3/MPS4-Fenix-Setup-XP-20261220.3.exe"
   }
 }
