@@ -1,13 +1,13 @@
 {
-  "version": "20261222.1",
-  "notes": "- Players are no longer restarted at midnight on the day an update is installed. That restart emptied the play queue.",
-  "installer": "MPS4-Fenix-Setup-20261222.1.exe",
-  "sha256": "F47C9A1318D2B05EDFE0B27F266DD9556A9285B36C2F14535C293510CC4D1C66",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261222.1/MPS4-Fenix-Setup-20261222.1.exe",
+  "version": "20261222.2",
+  "notes": "- AirPlay 2: MCS now plays to AirPlay 2 speakers, also on Windows XP. AirPlay 1 speakers keep working, and both kinds can play the same source together.\n- AirPlay 2: sound stays in step on AirPlay 2 speakers with every source, including Spotify, TIDAL, KKBox, TuneIn, iHeartRadio, SiriusXM, Calm Radio and the music library. Slower speakers no longer drop out and catch up every few seconds.\n- AirPlay 2: zones always appear as AirPlay 2 speakers, also when the computer is slow to start.\n- AirPlay 2: switching a zone off now also releases its speaker when another MCS computer was playing to it.\n- AirPlay 2: fixed a receiver stop after a different sender started playing to a zone.\n- The Wireless page shows whether each speaker uses AirPlay 1 or AirPlay 2.",
+  "installer": "MPS4-Fenix-Setup-20261222.2.exe",
+  "sha256": "D06099462994ACD9A6B253037FCBDFB03F195EFF3D2E53DA5A6C3EBB1293249D",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261222.2/MPS4-Fenix-Setup-20261222.2.exe",
   "xp": {
-    "version": "20261222.1",
-    "installer": "MPS4-Fenix-Setup-XP-20261222.1.exe",
-    "sha256": "D72CBDDBA1169549B05D702D11B2DD959FEC5441D273CD75EF6949BC7AD4C89C",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261222.1/MPS4-Fenix-Setup-XP-20261222.1.exe"
+    "version": "20261222.2",
+    "installer": "MPS4-Fenix-Setup-XP-20261222.2.exe",
+    "sha256": "8907264615D65907F5C4A4D27759EC6780EF01B69490272CC89B1C4AD91E7826",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261222.2/MPS4-Fenix-Setup-XP-20261222.2.exe"
   }
 }
