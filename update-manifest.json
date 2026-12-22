@@ -1,13 +1,13 @@
 {
-  "version": "20261220.4",
-  "notes": "- AirPlay 2: the installers now include the AirPlay 2 receiver. Earlier installers left it out, so a new installation could not receive AirPlay.\n- AirPlay 2: updating also brings the receiver up to date with this version.",
-  "installer": "MPS4-Fenix-Setup-20261220.4.exe",
-  "sha256": "AB90C25DC2B3DE399E55266B9A81C9FD9291479494205F7AE5D34AB2E565897E",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261220.4/MPS4-Fenix-Setup-20261220.4.exe",
+  "version": "20261222.1",
+  "notes": "- Players are no longer restarted at midnight on the day an update is installed. That restart emptied the play queue.",
+  "installer": "MPS4-Fenix-Setup-20261222.1.exe",
+  "sha256": "F47C9A1318D2B05EDFE0B27F266DD9556A9285B36C2F14535C293510CC4D1C66",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261222.1/MPS4-Fenix-Setup-20261222.1.exe",
   "xp": {
-    "version": "20261220.4",
-    "installer": "MPS4-Fenix-Setup-XP-20261220.4.exe",
-    "sha256": "48F4FF1F2BE57DD944C7684EC8D6432829878B43C62289AB27D1B156B9AED02C",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261220.4/MPS4-Fenix-Setup-XP-20261220.4.exe"
+    "version": "20261222.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261222.1.exe",
+    "sha256": "D72CBDDBA1169549B05D702D11B2DD959FEC5441D273CD75EF6949BC7AD4C89C",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261222.1/MPS4-Fenix-Setup-XP-20261222.1.exe"
   }
 }
