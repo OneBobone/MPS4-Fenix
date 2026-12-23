@@ -1,13 +1,13 @@
 {
-  "version": "20261222.2",
-  "notes": "- AirPlay 2: MCS now plays to AirPlay 2 speakers, also on Windows XP. AirPlay 1 speakers keep working, and both kinds can play the same source together.\n- AirPlay 2: sound stays in step on AirPlay 2 speakers with every source, including Spotify, TIDAL, KKBox, TuneIn, iHeartRadio, SiriusXM, Calm Radio and the music library. Slower speakers no longer drop out and catch up every few seconds.\n- AirPlay 2: zones always appear as AirPlay 2 speakers, also when the computer is slow to start.\n- AirPlay 2: switching a zone off now also releases its speaker when another MCS computer was playing to it.\n- AirPlay 2: fixed a receiver stop after a different sender started playing to a zone.\n- The Wireless page shows whether each speaker uses AirPlay 1 or AirPlay 2.",
-  "installer": "MPS4-Fenix-Setup-20261222.2.exe",
-  "sha256": "D06099462994ACD9A6B253037FCBDFB03F195EFF3D2E53DA5A6C3EBB1293249D",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261222.2/MPS4-Fenix-Setup-20261222.2.exe",
+  "version": "20261223.1",
+  "notes": "- Google Cast: MCS now plays to Google Cast speakers, such as Chromecast Audio and speakers with Chromecast built-in, also on Windows XP. Add them on the Wireless page like AirPlay speakers; they stay in step with the other zones.\n- Google Cast: Cast apps show the title and artist of what is playing, and other Cast controllers also show the cover art.\n- Google Cast: volume follows both ways between the speaker and its zone.\n- Google Cast: \"Stop casting\" on the speaker switches off only that speaker\u0027s zone; the source keeps playing in other rooms.\n- Now Playing: fixed a player that could show no title, artist, position or cover art after the server started, until the player was restarted.\n- Installer: updates no longer stall on computers without a default sign-in user; the players start for the user who is signed in.\n- Log archives now include the sender\u0027s message and licence line, also inside the zip.\n- The release notes window now shows the whole text.",
+  "installer": "MPS4-Fenix-Setup-20261223.1.exe",
+  "sha256": "6799F093C99FF03F0C316D0CBB51D2ADAFC0982EBE22DF093277C475509EBD86",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261223.1/MPS4-Fenix-Setup-20261223.1.exe",
   "xp": {
-    "version": "20261222.2",
-    "installer": "MPS4-Fenix-Setup-XP-20261222.2.exe",
-    "sha256": "8907264615D65907F5C4A4D27759EC6780EF01B69490272CC89B1C4AD91E7826",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261222.2/MPS4-Fenix-Setup-XP-20261222.2.exe"
+    "version": "20261223.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261223.1.exe",
+    "sha256": "95F7E1BB536C53FD260F8F3C962A04CD69EF7FAA0BC6240C6429FB5F32D0D65C",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261223.1/MPS4-Fenix-Setup-XP-20261223.1.exe"
   }
 }
