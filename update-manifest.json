@@ -1,13 +1,13 @@
 {
-  "version": "20261224.2",
-  "notes": "- NuVo menus: inputs that MCS does not play, such as HomeSeer or a NuVo tuner, can now get their own top menu from the Config page. The first time you open such an input, its menu is filled with what the control pads show today; every line keeps its own number, so the device behind it still answers when it is pressed.\n- NuVo menus: a read button fetches what the control pads show now, and a warning appears when that differs from the saved menu, with one click to take it over.\n- NuVo menus: the saved menu is sent again after each save, at start and after the amplifier restarts.\n- NuVo menus: standard items can be renamed per menu, and the menu editor now looks like a NuVo pad.\n- NuVo menus: the arrow buttons of the pad picture show correctly on iPad.\n- Schedule page: scenes and schedules on one page, with plain full-width lists.\n- Wireless page: one speaker list; Bluetooth is offered only where it works.",
-  "installer": "MPS4-Fenix-Setup-20261224.2.exe",
-  "sha256": "DF358CE254CE1D6CCA963CB36801C49C9BE9D24EBCCE8B7AB1442D2ED0BEEE79",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261224.2/MPS4-Fenix-Setup-20261224.2.exe",
+  "version": "20261224.3",
+  "notes": "- NuVo menus: move items in the menu editor by dragging the handle at the end of each row, as in the Fenix playlist editor; an open folder moves with its items.\n- NuVo menus: the amplifier\u0027s own lines (Favorites, Sources, Adv. Zone Control and Setup) look like the pad screen, and the editor lines up with the pad picture beside it.",
+  "installer": "MPS4-Fenix-Setup-20261224.3.exe",
+  "sha256": "EE32FACE0C5AD1F66470BA1A23E832646E6085E373E39C7A91EB649A44840DD9",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261224.3/MPS4-Fenix-Setup-20261224.3.exe",
   "xp": {
-    "version": "20261224.2",
-    "installer": "MPS4-Fenix-Setup-XP-20261224.2.exe",
-    "sha256": "EB58912216EC5AC031223164C818A1EA4EA25A320B691C2A83DB46C43B051183",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261224.2/MPS4-Fenix-Setup-XP-20261224.2.exe"
+    "version": "20261224.3",
+    "installer": "MPS4-Fenix-Setup-XP-20261224.3.exe",
+    "sha256": "FEA14AD4125E48B720B7312B87D1180ED12D4D7F33476A78E6661093231A627E",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261224.3/MPS4-Fenix-Setup-XP-20261224.3.exe"
   }
 }
