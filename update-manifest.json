@@ -1,13 +1,13 @@
 {
-  "version": "20261224.3",
-  "notes": "- NuVo menus: move items in the menu editor by dragging the handle at the end of each row, as in the Fenix playlist editor; an open folder moves with its items.\n- NuVo menus: the amplifier\u0027s own lines (Favorites, Sources, Adv. Zone Control and Setup) look like the pad screen, and the editor lines up with the pad picture beside it.",
-  "installer": "MPS4-Fenix-Setup-20261224.3.exe",
-  "sha256": "EE32FACE0C5AD1F66470BA1A23E832646E6085E373E39C7A91EB649A44840DD9",
-  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261224.3/MPS4-Fenix-Setup-20261224.3.exe",
+  "version": "20261226.1",
+  "notes": "- MusicPort: a zone switched on in MusicPort now always shows its music, favorites, playlists and queue. Before, switching on another zone than the one MusicPort opened on could leave the lists at \"Loading...\" and the queue at \"Nothing is playing right now\" while music was playing.",
+  "installer": "MPS4-Fenix-Setup-20261226.1.exe",
+  "sha256": "24E14CE9780710125A80D82ACDC3275E88E363156887C4EF1549FD97E96C1725",
+  "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261226.1/MPS4-Fenix-Setup-20261226.1.exe",
   "xp": {
-    "version": "20261224.3",
-    "installer": "MPS4-Fenix-Setup-XP-20261224.3.exe",
-    "sha256": "FEA14AD4125E48B720B7312B87D1180ED12D4D7F33476A78E6661093231A627E",
-    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261224.3/MPS4-Fenix-Setup-XP-20261224.3.exe"
+    "version": "20261226.1",
+    "installer": "MPS4-Fenix-Setup-XP-20261226.1.exe",
+    "sha256": "4BEB5443D1CC430BE4B5841A59D89BDD1B0FC70575578A76DD9D0ECA3838A5EA",
+    "download": "https://github.com/OneBobone/MPS4-Fenix/releases/download/fenix-20261226.1/MPS4-Fenix-Setup-XP-20261226.1.exe"
   }
 }
